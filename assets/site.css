@@ -131,6 +131,8 @@ button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(-
 .fig img,.fig video{width:100%}
 .fig figcaption{font-size:13px;color:var(--muted);padding:10px 14px;background:var(--surface)}
 .figs{display:grid;gap:18px}
+.destaque-summit{font-size:15px;color:var(--muted);border-left:3px solid var(--brand);padding:4px 0 4px 12px;margin:0 0 18px;max-width:60ch}
+.destaque-summit a{font-weight:600}
 
 /* eventos:inicio */
 .eventos{list-style:none;margin:0;padding:0;display:grid;gap:14px}
